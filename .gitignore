@@ -1,0 +1,23 @@
+# Flutter/Dart/Pub stuff
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+ios/Pods/
+android/.gradle/
+android/.idea/
+
+# IDE files
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# MacOS junk
+.DS_Store
+
+# Generated files
+Generated.xcconfig
+flutter_export_environment.sh
